@@ -28,3 +28,8 @@ a candidate key of an  entiy set is a minimal superkey
 a;though several candidate keys may exist, one of the candidate keys is selected to bethe promaty key
 la singuralidad
 inteligencia artificial
+alt hough several candidate keys may exist.one of the candidate keys is selected to be the promaty key
+a;t hough several candi
+the co mbination of primaty keys of the particpating entity sets formas asuper key of a relationship set 
+if we wish to track multiple meeting aates betweenj
+;a combinacion de llaves primarias 
