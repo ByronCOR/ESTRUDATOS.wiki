@@ -15,3 +15,16 @@ one to one one to many many to one many to many
 precencial
 sonme elements aikin a and b may not be mpped to any elements in the other set
 some elemntsin a and b may not be mapped to any elements in the other set
+some elements in a and b may not be mapped to any elements in the other set
+some elements in a and b may not be mpped to any elements in the other set
+some elements in a and b may not be mpaped toany elements in the other set
+some elements in a and b may not be mapped to any elements in the other set 
+some elements in a and b may not be mapped to any elements in  the other set
+some elements in a and b may not be mapped to any elements in the other set
+some elements in a and b may not be mapped to any elements in the other set
+a super key of an entity set is a set of one or more atrivutes whose values uniquely determine epachaentity
+
+a candidate key of an  entiy set is a minimal superkey 
+a;though several candidate keys may exist, one of the candidate keys is selected to bethe promaty key
+la singuralidad
+inteligencia artificial
